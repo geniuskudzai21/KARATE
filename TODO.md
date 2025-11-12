@@ -1,0 +1,6 @@
+- [x] Install Tailwind CSS dependencies in nust-karate directory
+- [x] Run npx tailwindcss init -p in nust-karate directory
+- [x] Update nust-karate/src/index.css with Tailwind directives
+- [ ] Build the project to check for errors
+- [ ] Run dev server and verify Tailwind classes work in browser
+- [ ] Test navigation and interactions for style conflicts
